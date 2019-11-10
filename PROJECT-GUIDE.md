@@ -37,7 +37,7 @@ Call the class investment_account with initialization parameter explained on thi
 
 ### 3.1 Running the Simulation
 
-The simulation consists of investing once per week, in the top <code>num_top_stocks<\code> stocks you initialized the investment_account class with. It will buy, then sell on that same day
+The simulation consists of investing once per week, in the top <code>num_top_stocks</code> stocks you initialized the investment_account class with. It will buy, then sell on that same day
 
 Assumptions
 <ul>
