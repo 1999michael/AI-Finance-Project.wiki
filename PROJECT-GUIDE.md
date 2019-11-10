@@ -43,7 +43,7 @@ Assumptions
 <ul>
   <li> You are guaranteed to get what you demand, i.e. the stock is always instantly bought/sold. </li>
   <li> You can sell/buy your stocks at the closing price of that day </li>
-<ul>
+</ul>
 
 ### 3.2 Damage Mitigation Techniques
 
